@@ -1,7 +1,20 @@
 {
   "permissions": {
     "allow": [
-      "Bash(gh auth *)"
+      "Bash(gh auth *)",
+      "Bash(mkdir -p \"/c/Users/USER/AppData/Local/Temp/claude/C--Users-USER-OneDrive-------homepage/09884a73-9317-401e-8853-bb4e986c1e63/scratchpad\")",
+      "Bash(node \"/c/Users/USER/AppData/Local/Temp/claude/C--Users-USER-OneDrive-------homepage/09884a73-9317-401e-8853-bb4e986c1e63/scratchpad/pack-test.js\")",
+      "PowerShell(Get-Command node -ErrorAction SilentlyContinue)",
+      "Bash(where python *)",
+      "Bash(python -m http.server 8790 --directory .)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://127.0.0.1:8790/clp.html)",
+      "PowerShell(Get-Command python, python3, py, node, npx -ErrorAction SilentlyContinue)",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri \"http://127.0.0.1:8791/clp.html\" -UseBasicParsing -TimeoutSec 5; \"STATUS=$\\($r.StatusCode\\) LEN=$\\($r.Content.Length\\)\" } catch { \"ERROR: $_\" })",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://127.0.0.1:8791/clp.html)",
+      "Bash(powershell -NoProfile -Command \"Get-NetTCPConnection -LocalPort 8791 -ErrorAction SilentlyContinue | Select-Object -ExpandProperty OwningProcess\")",
+      "PowerShell(Get-CimInstance Win32_Process -Filter \"Name='powershell.exe'\")",
+      "PowerShell(Stop-Process -Id 26708 -Force -Confirm:$false)",
+      "PowerShell(Get-Process -Id 26708 -ErrorAction SilentlyContinue)"
     ]
   }
 }
